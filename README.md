@@ -1,4 +1,4 @@
-# SecureNet – Network Security Monitoring and Protection Platform
+# SecureNet: Network Security Monitoring and Protection Platform
 
 A small educational Python project demonstrating **Release of Message Contents** and protecting messages with Fernet authenticated encryption.
 
