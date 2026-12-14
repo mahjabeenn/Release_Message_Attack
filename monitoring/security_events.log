@@ -1,0 +1,4 @@
+2026-12-08 22:14:09,922 | INFO | Normal plaintext communication completed.
+2026-12-08 22:14:36,232 | WARNING | Plaintext message intercepted by attacker.
+2026-12-08 22:14:58,233 | WARNING | Plaintext message detected and blocked.
+2026-12-08 22:15:09,082 | INFO | Authenticated encrypted message accepted.
